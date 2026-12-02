@@ -16,5 +16,5 @@
     </body>
 </html>
 ```
-**-> Once stored, deliver the exploit to victim hence, the level is solved** <br>
+**-> Once stored, deliver the exploit to victim** <br>
 ### The lab is solved ✅<br><br>
