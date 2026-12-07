@@ -21,7 +21,7 @@
 **-> Once stored, deliver the exploit to victim** <br>
 ### The lab is solved ✅<br><br>
 ## Lab: CSRF where token validation depends on request method
-
+<img width="1238" height="372" alt="Screenshot 2026-12-07 185848" src="https://github.com/user-attachments/assets/6a6fdbb7-7f4e-4ca1-8b06-11c5911199f3" /><br>
 ### Soln:
 **-> Login with the given creds and open my account and go to the exploit server** <br>
 **-> Now inspect that page in burp and check for the html template for the email section** <br>
