@@ -12,4 +12,7 @@
 ## Kerberoast
 **- Kerberoasting focuses on the acquisition of TGS tickets, specifically those related to services operating under user accounts in Active Directory (AD), excluding computer accounts. The encryption of these tickets utilizes keys that originate from user passwords, allowing for offline credential cracking. The use of a user account as a service is indicated by a non-empty ServicePrincipalName (SPN) property.<br>
 Any authenticated domain user can request TGS tickets, so no special privileges are needed.** <br>
+## Role of SPN
+**- When a user tries to access a service, the client presents the SPN to the Domain Controller. Active Directory finds the account linked to that SPN and issues an encrypted Kerberos ticket so the user can securely connect without sending passwords over the network** <br>
+**- Every SPN must be unique across an Active Directory forest. If an SPN is missing or duplicated across two accounts, Kerberos fails and the system may fall back to older, less secure protocols like NTLM** <br>
 
