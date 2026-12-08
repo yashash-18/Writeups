@@ -15,4 +15,24 @@ Any authenticated domain user can request TGS tickets, so no special privileges 
 ## Role of SPN
 **- When a user tries to access a service, the client presents the SPN to the Domain Controller. Active Directory finds the account linked to that SPN and issues an encrypted Kerberos ticket so the user can securely connect without sending passwords over the network** <br>
 **- Every SPN must be unique across an Active Directory forest. If an SPN is missing or duplicated across two accounts, Kerberos fails and the system may fall back to older, less secure protocols like NTLM** <br>
+## In an Active Directory network, three main players make this happen: 
+### - the Client (your computer/browser), 
+### - the KDC (Key Distribution Center, which lives on your Domain Controller and acts as the central security guard)
+### - the Service (the file server, database, or website you want to use).
+## How does it work
+**>> You log in: You type your username and password into your work computer.** <br>
+**>> Client encrypts a timestamp: Your computer converts your password into a cryptographic key and uses it to lock (encrypt) the current time.** <br>
+**>> Client contacts the KDC: Your computer sends your username and that locked timestamp to the Key Distribution Center (KDC) on the Domain Controller.** <br>
+**>> KDC verifies your identity: The KDC looks up your password key in Active Directory, unlocks the timestamp, and confirms it matches the current time (proving you know the password without sending it over the network).** <br>
+**>> KDC issues a TGT: The KDC creates a Ticket Granting Ticket (TGT)—your master pass—locks it with its own secret key, and sends it back to your computer.** <br>
+**>> Client stores the TGT: Your computer saves this TGT in its temporary memory for the rest of your session (usually 10 hours).** <br>
+**>> You request a service: Later, you open a browser or app (the client) to access a resource, like an internal HR website (http://company.local).** <br>
+**>> Client builds the SPN: Your browser automatically translates that web address into a Service Principal Name (SPN), such as HTTP/hr.company.local.** <br>
+**>> Client asks for a Service Ticket: Instead of asking for your password again, your computer sends your saved TGT (master pass) and the SPN (the service you want) to the KDC.** <br>
+**>> KDC checks the TGT and finds the SPN: The KDC unlocks your TGT to verify your session is still valid, then searches Active Directory for the SPN to find which service account runs that HR website.** <br>
+**>> KDC creates a Service Ticket: The KDC generates a Service Ticket containing your user details and permissions, and encrypts it using the HR service account's secret password key.** <br>
+**>> KDC sends the ticket to your computer: The KDC returns this locked Service Ticket to your computer (your computer cannot read or alter it because it doesn't have the HR service's key).** <br>
+**>> Client presents the ticket to the service: Your computer forwards that locked Service Ticket directly to the HR website server.** <br>
+**>> Service unlocks the ticket: The HR server uses its own secret key to unlock the ticket, sees your verified identity inside, and trusts that the KDC already checked your credentials.** <br>
+**>> Access granted: The HR website opens for you automatically without ever prompting you for a password** <br>
 
