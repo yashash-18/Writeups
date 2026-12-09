@@ -81,5 +81,10 @@
 **-> Once stored, deliver the exploit to victim** <br>
 ### The lab is solved ✅<br><br>
 
+## Lab-5: CSRF where token is tied to non-session cookie
+### Soln:
+**-> Login with the given creds and open my account and go to the exploit server** <br>
+**-> Now inspect that page in burp and check for the html template for the email section** <br>
+
 
 
