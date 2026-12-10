@@ -87,6 +87,7 @@
 **-> Now inspect that page in burp and check for the html template for the email section** <br><br>
 
 ## Lab-6: CSRF where token is duplicated in cookie
+<img width="1287" height="396" alt="image" src="https://github.com/user-attachments/assets/9d8ed7b3-f3b3-4978-9c07-c5c6de2cc2a7" /><br>
 ### Soln:
 **-> Login with the given creds and open my account and go to the exploit server** <br>
 **-> Now inspect that page in burp and check for the html template for the email** <br>
