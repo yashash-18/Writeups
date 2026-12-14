@@ -12,13 +12,6 @@
 ## Kerberoast
 **- Kerberoasting focuses on the acquisition of TGS tickets, specifically those related to services operating under user accounts in Active Directory (AD), excluding computer accounts. The encryption of these tickets utilizes keys that originate from user passwords, allowing for offline credential cracking. The use of a user account as a service is indicated by a non-empty ServicePrincipalName (SPN) property.<br>
 Any authenticated domain user can request TGS tickets, so no special privileges are needed.** <br>
-## Domain Controller (DC)
-**- A domain controller is a Windows Server that runs Active Directory and acts as the central authority for a network** <br>
-**- When someone logs in to any computer in the domain, the DC checks their username and password and decides what they're allowed to access. Instead of creating separate accounts on every PC, you manage everything in one place** <br>
-**It provides:** <br>
-**- A directory database of users, groups, computers, and other objects (like a phonebook for the network)** <br>
-**- Authentication: it verifies who you are, using Kerberos and NTLM** <br>
-**- Authorization and policy: it controls who can access what, and applies Group Policy (rules pushed to all computers, such as password rules or blocked settings)** <br>
 ## Role of SPN
 **- When a user tries to access a service, the client presents the SPN to the Domain Controller. Active Directory finds the account linked to that SPN and issues an encrypted Kerberos ticket so the user can securely connect without sending passwords over the network** <br>
 **- Every SPN must be unique across an Active Directory forest. If an SPN is missing or duplicated across two accounts, Kerberos fails and the system may fall back to older, less secure protocols like NTLM** <br>
@@ -42,13 +35,20 @@ Any authenticated domain user can request TGS tickets, so no special privileges 
 **>> Client presents the ticket to the service: Your computer forwards that locked Service Ticket directly to the HR website server.** <br>
 **>> Service unlocks the ticket: The HR server uses its own secret key to unlock the ticket, sees your verified identity inside, and trusts that the KDC already checked your credentials.** <br>
 **>> Access granted: The HR website opens for you automatically without ever prompting you for a password** <br>
-
+## Domain Controller (DC)
+**- A domain controller is a Windows Server that runs Active Directory and acts as the central authority for a network** <br>
+**- When someone logs in to any computer in the domain, the DC checks their username and password and decides what they're allowed to access. Instead of creating separate accounts on every PC, you manage everything in one place** <br>
+**It provides:** <br>
+**- A directory database of users, groups, computers, and other objects (like a phonebook for the network)** <br>
+**- Authentication: it verifies who you are, using Kerberos and NTLM** <br>
+**- Authorization and policy: it controls who can access what, and applies Group Policy (rules pushed to all computers, such as password rules or blocked settings)** <br>
+## Organizational Unit (OU): It is a container or a folder which contains different kind of objects like users, computers, groups, and servers etc...
 ## Set Up an AD Domain From Scratch
 ### Goal:
 <img width="937" height="257" alt="image" src="https://github.com/user-attachments/assets/0ca07365-438e-4a7e-a043-029ca173449c" /><br>
 ### Steps to build or set up the AD Domain:
 **_> Install Windows server on the VM** <br>
-**_> Once u log in a server manager dashboard is being displayed 
+**_> Once u log in a server manager dashboard is being displayed** <br>
 **_> In that 
 	Go to Manage-> Add roles and features-> Select Server roles** <br>
 **_> here we need to choose which all the features or roles of the AD that we need** <br>
@@ -60,7 +60,22 @@ Any authenticated domain user can request TGS tickets, so no special privileges 
 **_> Now add a forest and name the domain with .local extension as we are doing the local domain in here itself and then name the domain name** <br>
 **_>  create a pass for the domain and then install the system after that it reboots the machine** <br>
 **_> Now after logged-in in windows manager tools there we can see the features of AD that has been installed** <br>
-**_> In that go to Users and Computers 
+**_> In that go to Users and Computers now create organizational units and we can also create OU in OU** <br>
+**_> Under the organizational units(OU) we can create server, users and computers as well** <br>
+**_> Now let's create a group under the Users OU and while creating it we have two options i.e, group scope and group type** <br>
+<img width="372" height="232" alt="image" src="https://github.com/user-attachments/assets/928a42b7-4fcc-4bb7-aa09-e6a5e5ececac" /><br>
+### Group type
+#### Security: can be given permissions (files, folders, printers) and can also be used for email. This is the normal choice.
+#### Distribution: only for email mailing lists. It can't be given permissions.
+### Group scope
+#### Domain local: can be used for permissions only in its own domain. Members can come from any domain.
+#### Global: members can only come from its own domain. It can be used anywhere in the forest.
+#### Universal: members can come from any domain in the forest, and it can be used anywhere in the forest.
+**_> In single-domain we generally use **Global+Security**** <br>
+
+
+
+
 
 
 
