@@ -12,6 +12,13 @@
 ## Kerberoast
 **- Kerberoasting focuses on the acquisition of TGS tickets, specifically those related to services operating under user accounts in Active Directory (AD), excluding computer accounts. The encryption of these tickets utilizes keys that originate from user passwords, allowing for offline credential cracking. The use of a user account as a service is indicated by a non-empty ServicePrincipalName (SPN) property.<br>
 Any authenticated domain user can request TGS tickets, so no special privileges are needed.** <br>
+## Domain Controller (DC)
+**- A domain controller is a Windows Server that runs Active Directory and acts as the central authority for a network** <br>
+**- When someone logs in to any computer in the domain, the DC checks their username and password and decides what they're allowed to access. Instead of creating separate accounts on every PC, you manage everything in one place** <br>
+**- It provides:** <br>
+**- A directory database of users, groups, computers, and other objects (like a phonebook for the network)** <br>
+**- Authentication: it verifies who you are, using Kerberos and NTLM** <br>
+**- Authorization and policy: it controls who can access what, and applies Group Policy (rules pushed to all computers, such as password rules or blocked settings)** <br>
 ## Role of SPN
 **- When a user tries to access a service, the client presents the SPN to the Domain Controller. Active Directory finds the account linked to that SPN and issues an encrypted Kerberos ticket so the user can securely connect without sending passwords over the network** <br>
 **- Every SPN must be unique across an Active Directory forest. If an SPN is missing or duplicated across two accounts, Kerberos fails and the system may fall back to older, less secure protocols like NTLM** <br>
