@@ -36,3 +36,24 @@ Any authenticated domain user can request TGS tickets, so no special privileges 
 **>> Service unlocks the ticket: The HR server uses its own secret key to unlock the ticket, sees your verified identity inside, and trusts that the KDC already checked your credentials.** <br>
 **>> Access granted: The HR website opens for you automatically without ever prompting you for a password** <br>
 
+## Set Up an AD Domain From Scratch
+### Goal:
+<img width="937" height="257" alt="image" src="https://github.com/user-attachments/assets/0ca07365-438e-4a7e-a043-029ca173449c" /><br>
+### Steps to build or set up the AD Domain:
+**_> Install Windows server on the VM** <br>
+**_> Once u log in a server manager dashboard is being displayed 
+**_> In that 
+	Go to Manage-> Add roles and features-> Select Server roles** <br>
+**_> here we need to choose which all the features or roles of the AD that we need** <br>
+**_> We have choosen
+	-> AD Domain Services
+	-> DNS Server** <br>
+**_> After the click on next and install the system** <br>
+**_> Click on promote this server to Dc Which mean that we need to set up a domain controller (DC)** <br>
+**_> Now add a forest and name the domain with .local extension as we are doing the local domain in here itself and then name the domain name** <br>
+**_>  create a pass for the domain and then install the system after that it reboots the machine** <br>
+**_> Now after logged-in in windows manager tools there we can see the features of AD that has been installed** <br>
+**_> In that go to Users and Computers 
+
+
+
