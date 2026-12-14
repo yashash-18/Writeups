@@ -71,7 +71,9 @@ Any authenticated domain user can request TGS tickets, so no special privileges 
 #### Domain local: can be used for permissions only in its own domain. Members can come from any domain.
 #### Global: members can only come from its own domain. It can be used anywhere in the forest.
 #### Universal: members can come from any domain in the forest, and it can be used anywhere in the forest.
-**_> In single-domain we generally use **Global+Security**** <br>
+**_> In single-domain we generally use Global+Security**<br>
+
+
 
 
 
