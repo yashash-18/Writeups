@@ -54,4 +54,7 @@ Running (JUST GUESSING): Microsoft Windows 2022|2012|2016 (88%)
 OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2012:r2 cpe:/o:microsoft:windows_server_2016
 Aggressive OS guesses: Microsoft Windows Server 2022 (88%), Microsoft Windows Server 2012 R2 (85%), Microsoft Windows Server 2016 (85%)
 ```
+<img width="871" height="720" alt="image" src="https://github.com/user-attachments/assets/35c9ca1f-6941-461c-898a-04ec1b47448e" /><br>
+
+
 
