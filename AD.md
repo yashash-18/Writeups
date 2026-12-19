@@ -45,6 +45,8 @@ Any authenticated domain user can request TGS tickets, so no special privileges 
 ## smbmap
 **- smbmap is a command line tool used to discover and enumerate shares on a computer running on the smb (Server Message Block) protocol** <br>
 <img width="567" height="210" alt="image" src="https://github.com/user-attachments/assets/88c3689d-aaeb-4a7f-8cbd-0a8958bc960b" /><br><br>
+## impacket
+**- ```impacket-GetUserSPNs -request active.htb/username -save -outputfile GetUserSPNs.out``` the GetUserSPNs command is specifically designed to retrive Service Principle Names (SPN) associated with a given service account** <br>
 ## Organizational Unit (OU): It is a container or a folder which contains different kind of objects like users, computers, groups, and servers etc...
 ## Set Up an AD Domain From Scratch
 ### Goal:
