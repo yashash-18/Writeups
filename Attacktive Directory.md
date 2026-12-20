@@ -10,5 +10,12 @@
 **- We cracked and found the password using hashcat where the ```user=svc-admin``` and ```pass=management2005```** <br>
 <img width="947" height="667" alt="image" src="https://github.com/user-attachments/assets/11d99531-cb94-402f-b71a-916276165030" /><br>
 **- Now using smbclient lets find the shares of that user in that domain** <br>
+<img width="700" height="192" alt="image" src="https://github.com/user-attachments/assets/5c0847ae-f92a-4be6-b082-b59dbd79380e" /><br>
+**- Now check for any share that we have the access to** <br>
+<img width="942" height="251" alt="image" src="https://github.com/user-attachments/assets/7a521c79-757d-4caa-bdb2-2a1702bf509e" />
+**- Found a text file as using cat cant read that file which mean we dont have the read access, so using ```get``` we can get the file to wherever we had started smbclient it is being stored there** <br>
+
+
+
 
 
