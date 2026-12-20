@@ -46,6 +46,7 @@ Any authenticated domain user can request TGS tickets, so no special privileges 
 **- smbmap is a command line tool used to discover and enumerate shares on a computer running on the smb (Server Message Block) protocol** <br>
 **- ```smbmap -H axtive.htb -r```** <br>
 **- ```smbclient -L //active.htb -U username``` to list the shares** <br>
+**- ```smbclient //active.htb/sharename -U username``` to connect to a specific share name** <br>
 <img width="567" height="210" alt="image" src="https://github.com/user-attachments/assets/88c3689d-aaeb-4a7f-8cbd-0a8958bc960b" /><br><br>
 ## impacket
 **- ```impacket-GetUserSPNs -request active.htb/username -save -outputfile GetUserSPNs.out``` the GetUserSPNs command is specifically designed to retrive Service Principle Names (SPN) associated with a given service account** <br>
