@@ -18,6 +18,16 @@
 **- Using ```secretsdump.py``` it dumps every single credential in the Active Directory domain** <br>
 **- Ran ```secretsdump.py spookysec.local/backup:backup2517860@10.48.154.251``` and we get all the available details of the user in the Active Directory domain.The backup account had DRSUAPI replication right** <br>
 <img width="936" height="810" alt="image" src="https://github.com/user-attachments/assets/f55d8ee7-d74b-47d0-80b9-c31f10fc5d70" /><br>
+**- Found the Administrators NT Hash and also other users hash as well** <br>
+**- Now Since we got the Administrator NT hash from the DC dump, lets run Evil-WinRM tool to get an interactive PowerShell session** <br>
+<img width="785" height="742" alt="image" src="https://github.com/user-attachments/assets/6980ecb4-76d2-4378-a4af-8906d5b57961" /><br>
+### Found the Flag of the Administrator account 
+**- As we have administrator access directly now try getting into every users account and find the flag of each user..** <br>
+<img width="852" height="842" alt="image" src="https://github.com/user-attachments/assets/05af0486-fb18-43b9-afc1-ea17dc2d9d89" /><br>
+### Found the Flag of the svc-admin and backup account as well 
+
+
+
 
 
 
