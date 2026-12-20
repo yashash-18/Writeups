@@ -15,6 +15,11 @@
 <img width="942" height="251" alt="image" src="https://github.com/user-attachments/assets/7a521c79-757d-4caa-bdb2-2a1702bf509e" /><br>
 **- Found a text file as using cat cant read that file which mean we dont have the read access, so using ```get``` we can get the file to wherever we had started smbclient it is being stored there** <br>
 <img width="540" height="140" alt="image" src="https://github.com/user-attachments/assets/3e7c9efe-8505-44bb-9294-f5cce3668ac8" /><br>
+**- Using ```secretsdump.py``` it dumps every single credential in the Active Directory domain** <br>
+**- Ran ```secretsdump.py spookysec.local/backup:backup2517860@10.48.154.251``` and we get all the available details of the user in the Active Directory domain.The backup account had DRSUAPI replication right** <br>
+<img width="936" height="810" alt="image" src="https://github.com/user-attachments/assets/f55d8ee7-d74b-47d0-80b9-c31f10fc5d70" /><br>
+
+
 
 
 
