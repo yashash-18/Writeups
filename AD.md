@@ -50,6 +50,7 @@ Any authenticated domain user can request TGS tickets, so no special privileges 
 <img width="567" height="210" alt="image" src="https://github.com/user-attachments/assets/88c3689d-aaeb-4a7f-8cbd-0a8958bc960b" /><br><br>
 ## impacket
 **- ```impacket-GetUserSPNs -request active.htb/username -save -outputfile GetUserSPNs.out``` the GetUserSPNs command is specifically designed to retrive Service Principle Names (SPN) associated with a given service account** <br>
+### GetNPUsers.py: It is a specific script within it used to check for accounts that do not require Kerberos pre-authentication..
 ## Organizational Unit (OU): It is a container or a folder which contains different kind of objects like users, computers, groups, and servers etc...
 ## Set Up an AD Domain From Scratch
 ### Goal:
